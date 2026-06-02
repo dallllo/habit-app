@@ -58,7 +58,11 @@ PostgreSQL – Relational database
 GetX / Bloc – State management
 📱 App Screens
 
-WhatsApp Image 2026-04-19 at 3 14 24 AM WhatsApp Image 2026-04-19 at 3 14 25 AM WhatsApp Image 2026-04-19 at 3 14 25 AM (1) WhatsApp Image 2026-04-19 at 3 14 25 AM (2)
+
+
+
+
+
 
 🗄️ Database Design
 
