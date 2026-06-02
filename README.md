@@ -56,13 +56,6 @@ Dart – Programming language
 Supabase – Backend (Auth + Database + Realtime)
 PostgreSQL – Relational database
 GetX / Bloc – State management
-📱 App Screens
-
-
-
-
-
-
 
 🗄️ Database Design
 
@@ -82,18 +75,6 @@ Linked to habits
 One User → Many Habits
 One Habit → Many Logs
 📱 Getting Started
-
-Prerequisites
-
-Flutter SDK
-Supabase project
-Android Studio / VS Code
-Installation
-
-git clone https://github.com/flutter-gg-2026/personal-habit-tracker-app-the-incredibles.git
-cd personal-habit-tracker-app-the-incredibles
-flutter pub get
-Run the App
 
 flutter run
 🔑 Environment Setup
